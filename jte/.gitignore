@@ -1,0 +1,46 @@
+/jte
+jte.exe
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.prof
+
+# 付费模块二进制（永不提交）
+modules/bin/
+modules/*.so
+modules/*.sig
+modules/*.dll
+modules/*.exe
+
+# 测试文件
+*_test.go
+
+vendor/
+
+/web/dist/
+/web/node_modules/
+
+modules/*.json
+modules/*.invalid-*
+
+# 付费模块接线（builtin 编译入口，仅本地保留，不进开源仓库）
+cmd/jte/builtin_modules.go
+
+.env
+*.log
+
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+.DS_Store
+Thumbs.db
+
+# 发布打包产物（make-release.ps1 生成）
+dist/
+release/
